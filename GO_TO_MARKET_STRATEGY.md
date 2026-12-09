@@ -1,10 +1,10 @@
-# 🚀 Revix CRM: Go-To-Market (GTM) Strategy, Pitch Playbook & Launch Guide
+# 🚀 Revix CRM (Salesforge): Go-To-Market (GTM) Strategy, Pitch Playbook & Launch Guide
 
 ---
 
 ## 🎯 Executive Summary & Core Value Proposition
 
-**Revix CRM** is an **Autonomous AI Lead Prospecting & Multi-Channel Outreach CRM** that replaces fragmented, expensive sales tech stacks (Apollo + HubSpot + Instantly + Twilio + Zapier) with a unified, self-hosted platform.
+**Revix CRM (Salesforge)** is an **Autonomous AI Lead Prospecting & Multi-Channel Outreach CRM** that replaces fragmented, expensive sales tech stacks (Apollo + HubSpot + Instantly + Twilio + Zapier) with a unified, self-hosted platform.
 
 ### The Problem in the Market:
 - Sales agencies and founders spend **$300–$1,200/month** on separate subscriptions for Lead Finding, Email Warmup, CRM, WhatsApp Gateways, and AI tools.
